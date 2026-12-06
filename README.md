@@ -9,14 +9,6 @@
     <a href="https://www.linkedin.com/in/julia-tobaruela-garcia/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
-    <a href="mailto:julia.tobaruela@estudiantat.upc.edu">
-      <img src="https://img.shields.io/badge/Email-24292F?style=flat-square&logo=maildotru&logoColor=white" alt="Email" />
-    </a>
-    <!-- Uncomment once you want to link your TryHackMe profile
-    <a href="https://tryhackme.com/p/YOUR_USERNAME">
-      <img src="https://img.shields.io/badge/TryHackMe-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe" />
-    </a>
-    -->
   </p>
 </div>
 
@@ -24,9 +16,8 @@
 
 ### About Me
 
-- **Education:** 3rd-year **Computer Engineering** student at **Universitat Politècnica de Catalunya (FIB - UPC)**, specializing in **Cybersecurity & IT**.
-- **Community & Leadership:** Member of **FIB Visiona** (co-leading tech career fair campaigns for 500+ students and coordinating technical workshops) and **UPC Student Mentor** for first-year engineering students.
-- **Languages:** Catalan (Native), Spanish (Native), English (C1 Advanced).
+- 3rd-year **Computer Engineering** student at **Universitat Politècnica de Catalunya (FIB - UPC)**, specializing in **Cybersecurity & IT**.
+- Member of **FIB Visiona** (co-leading tech career fair campaigns for 500+ students and coordinating technical workshops) and **UPC Student Mentor** for first-year engineering students.
 
 ---
 
